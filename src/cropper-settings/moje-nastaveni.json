@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "savedAt": "2026-07-09T17:56:00.893Z",
+  "cropSize": 200,
+  "cornerRadius": 100,
+  "imageScale": 0.4099999999999999,
+  "imageX": -363.2318928557871,
+  "imageY": -851.5818637740233,
+  "borderWidth": 10,
+  "borderColor": "#ffffff",
+  "shadowBlur": 8,
+  "shadowOffsetX": 0,
+  "shadowOffsetY": 0,
+  "shadowOpacity": 20,
+  "shadowColor": "#111827",
+  "exportFormat": "png"
+}
